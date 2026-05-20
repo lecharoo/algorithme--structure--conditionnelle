@@ -1,0 +1,17 @@
+Algorithme comparaison;
+var:
+a,b:reels;
+debut;
+afficher "veuillez entrer un reel";
+saisir a,
+afficher "veuillez entrer un reel";
+saisir b;
+si a>b alors:
+afficher "a est le plus grand";
+finsi
+si b>a alors:
+afficher "b est le plus grand";
+finsi 
+si a=b alors: afficher"il n'ya pas de plus grand";
+finsi 
+fin
